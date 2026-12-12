@@ -9,9 +9,12 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
   room; 12 x 12 ft with the porch). It keeps its lights and its network connection, and the outdoor Wi-Fi access
   point 3 is now inside the dressing room. Removed with the shed: lights L3, L4, switch S3, outlets P4, P6. The
   IDs are not reused. Proposed, not yet confirmed by the owner: subpanel A, ground bar G and surge protector SP on
-  the dressing room south wall; PoE switch 1 and AP 3 high on the dressing room west wall; camera 2 kept and moved
+  the dressing room south wall; PoE switch 1 and AP 3 high on the dressing room west wall; camera 2 moved
   to the new south wall; heater B moved east; feeder and fiber trench around the east and south sides. Older notes
   below still mention the shed.
+- Sauna building power (owner decision, Dec 12, 2026): the electrician decides whether the building needs a
+  subpanel at all and what size the feeder is. Subpanel A and the 60 A feeder F1 on the drawings are placeholders
+  until then. Camera 2 stays (owner decision, Dec 12, 2026).
 - Exterior stair motion sensors removed (owner decision, Nov 16, 2026): the Govee lights for L17, L18 have
   integrated motion control, so no separate sensors are installed. Garage-sheet S10 and S11 are gone; the two
   lights stay powered all the time on C10 and have no wall switch.
@@ -278,6 +281,6 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
 - Main panel location: deferred by the owner on Nov 10, 2026. Candidates: garage east wall south of S1/S3, or
   the garage side of the stair wall east of the water heater. It cannot stay under the stair.
 - Sauna switches S1, S2, S4: east or west of the porch door?
-- Sauna building after the shed removal (Dec 12, 2026): confirm the proposed positions of subpanel A, switch 1, AP 3
-  and camera 2, and whether camera 2 stays at all.
+- Sauna building after the shed removal (Dec 12, 2026): confirm the proposed positions of switch 1, AP 3 and
+  camera 2. Subpanel A and the feeder size are left to the electrician.
 - Riser fiber path, edge switch locations, rack cooling, which switch feeds the 2nd-floor hall sensors.

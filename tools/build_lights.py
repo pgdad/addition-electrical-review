@@ -307,7 +307,7 @@ NETWORK = {
  "S": [
   ("1", "switch", "PoE switch", "Dressing room west wall, north of outlet P1", 5.0, "Fiber in from the garage; position proposed (Dec 12, 2026)"),
   ("3", "ap", "Outdoor PoE AP", "Inside the dressing room, high on the west wall", 7.0, "Owner decision, Dec 12, 2026; exact spot proposed"),
-  ("2", "camera", "Outdoor PoE camera", "Outside the dressing room south wall", 8.0, "Outdoor copper run; surge protector SP on ground bar G; kept after the shed was removed (to confirm)"),
+  ("2", "camera", "Outdoor PoE camera", "Outside the dressing room south wall", 8.0, "Outdoor copper run; surge protector SP on ground bar G; kept after the shed was removed (owner decision, Dec 12, 2026)"),
  ],
 }
 # ---- Ethernet runs (proposed, third floor only so far): level -> (switch item, [(device item, cable, PoE W (0 = data only),

@@ -33,7 +33,7 @@ Network and power
 1 PoE switch, fiber in, dressing room west wall
 2 PoE camera, outside south wall
 3 Outdoor PoE AP, inside, dressing room west wall
-A Subpanel, 60A 240V feeder F1, dressing room
+A Subpanel, if needed; feeder size by electrician
 B Space heater, 20A dedicated
 J Sauna light control unit, low, dressing room
 P1 Dressing room outlet
@@ -61,3 +61,4 @@ Dec 12, 2026 (owner decision): the shed is removed. The building is the sauna on
 Moved into the dressing room (positions proposed, not yet confirmed): subpanel A, ground bar G and surge protector SP on the
 south wall; PoE switch 1 and outdoor AP 3 high on the west wall. Camera 2 moved to the new south wall. Heater B moved east
 to keep the space in front of A clear. Switch 1 takes its power from P1 below it; the fiber comes in beside the feeder at A.
+Dec 12, 2026 (owner decision): camera 2 stays. Whether subpanel A is needed at all, and the feeder size, are for the electrician to decide.

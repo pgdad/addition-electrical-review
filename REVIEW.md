@@ -348,13 +348,16 @@ porch, dressing room and sauna room, 12 x 12 ft with the porch. The drawing file
 - **Fiber** (owner decision, Nov 10, 2026): the feeder trench carries a second conduit for the fiber to
   switch 1. Since Dec 12, 2026 the trench is drawn around the east and south sides of the building to reach subpanel A. Check with the electrician: separation between the power and data conduits in the shared trench.
 - **Feeder**: 60 A, 240 V is ample for a 20 A heater, one 20 A receptacle circuit and a lighting circuit.
-  With the shed gone the load is smaller still; a smaller feeder would do, but ask the electrician before changing it.
+  With the shed gone the load is smaller still. The owner has left the feeder size, and whether a subpanel is needed
+  at all, to the electrician (Dec 12, 2026). If there is no subpanel, the building is fed by branch circuits from the
+  garage; the electrician then settles the disconnect, the grounding and where ground bar G for camera 2 is bonded.
   It needs four wires (separate neutral and ground), a disconnect at the building (a main breaker in A),
   and burial depth per the wiring method (18 in for PVC conduit).
 - **Grounding electrode**: a detached building with a feeder needs its own electrode (normally two rods)
   connected to the subpanel's grounding bar. G and A are now side by side on the dressing room south wall (proposed, Dec 12, 2026).
   Resolved on the drawing (Nov 10, 2026): G is now shown bonded to A's grounding bar as well as to the rods.
-- **Subpanel A in the dressing room** (proposed position, Dec 12, 2026): A can not go in the sauna room, so it is
+- **Subpanel A in the dressing room** (proposed position, Dec 12, 2026; applies only if the electrician keeps a
+  subpanel): A can not go in the sauna room, so it is
   on the dressing room south wall at the west end. The dressing room is only 6 ft wide. Keep 30 in x 36 in clear
   in front of A: heater B was moved east for that, and a bench or hooks must stay out of that space. Ask the
   inspector whether a panel is acceptable in a sauna dressing room (steam and damp from the sauna door), and
