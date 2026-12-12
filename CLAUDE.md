@@ -1,7 +1,7 @@
 # Laine addition: electrical, lighting and network review
 
 You are reviewing a homeowner's electrical, lighting and low-voltage design for a three-story addition
-(garage + enclosed hallway, second floor, third floor) and a separate sauna/shed outbuilding.
+(garage + enclosed hallway, second floor, third floor) and a separate sauna outbuilding (its shed half was removed on Dec 12, 2026).
 
 ## Files
 - plans/A2-garage-first-floor.pdf, A3-second-floor.pdf, A4-third-floor.pdf: the architect's sheets
@@ -36,7 +36,7 @@ Do not change the drawings.
 Build a single self-contained `lights-3d.html` (three.js from a pinned CDN version, no build step) that
 opens by double-click in a browser:
 - Model the addition as stacked levels using real dimensions from the plans: garage/hallway at ground
-  level (9 ft ceiling), second floor above the garage, third floor above that, and the sauna/shed
+  level (9 ft ceiling), second floor above the garage, third floor above that, and the sauna
   20 ft south of the garage SW corner (its east wall in line with the garage west wall).
   Exterior walls as translucent boxes, floor slabs as thin planes, stairs as simple stepped blocks.
 - Place every light (L#) at its drawing position, at ceiling height for ceiling lights, ~6.5 ft for wall

@@ -5,6 +5,13 @@ Items marked (proposed) were the designer's suggestion and are not yet confirmed
 The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
 
 ## Whole building
+- Shed removed (owner decision, Dec 12, 2026): the outbuilding is the sauna only (porch, dressing room, sauna
+  room; 12 x 12 ft with the porch). It keeps its lights and its network connection, and the outdoor Wi-Fi access
+  point 3 is now inside the dressing room. Removed with the shed: lights L3, L4, switch S3, outlets P4, P6. The
+  IDs are not reused. Proposed, not yet confirmed by the owner: subpanel A, ground bar G and surge protector SP on
+  the dressing room south wall; PoE switch 1 and AP 3 high on the dressing room west wall; camera 2 kept and moved
+  to the new south wall; heater B moved east; feeder and fiber trench around the east and south sides. Older notes
+  below still mention the shed.
 - Exterior stair motion sensors removed (owner decision, Nov 16, 2026): the Govee lights for L17, L18 have
   integrated motion control, so no separate sensors are installed. Garage-sheet S10 and S11 are gone; the two
   lights stay powered all the time on C10 and have no wall switch.
@@ -41,7 +48,7 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
   aux switch and the other is the Inovelli main switch; a traveler wire runs between the two boxes.
   Which end is the aux is confirmed by the owner (Nov 10, 2026): garage S2 (main S1), S7 (main S4), S8 (main 2F S4),
   S9 (main 2F S16); second floor S19 (S1), S20 (S2), S21 (S8), S22 (S5), S23 (S6), S25 (S24), S26 (S10);
-  third floor S2 (S1), S10 (2F S17); third-floor S8 and S9 were removed later (Nov 14 and 16, 2026). The shed has no 3-way pairs.
+  third floor S2 (S1), S10 (2F S17); third-floor S8 and S9 were removed later (Nov 14 and 16, 2026). The sauna building has no 3-way pairs.
 - Network cabling split (owner decision, Nov 14, 2026): the electrician installs the empty network conduits, with a
   box or low-voltage ring at each device and a pull string in each conduit. The owner supplies, pulls, terminates and
   tests all copper (Ethernet) and fiber cables. Conduit size and type are still to be agreed with the electrician.
@@ -62,7 +69,7 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
   - O1/O2 wall opener outlets stay; O3/O4 are spares, just in case. All outside garage lights on S3.
   - No blind outlets in the gaps between the west-office south windows. AP count and coverage accepted as is.
   - Ethernet plans for the garage, second and third floors are confirmed.
-  - The shed feeder trench gets a second conduit for the fiber.
+  - The sauna building feeder trench gets a second conduit for the fiber.
 - Lighting standard: dimmable Govee ceiling lights; Inovelli White Series wall switches in smart-bulb mode
   (switches send scene/automation commands; the bulbs stay powered).
   Exception (owner decision, Nov 9, 2026): switches on non-smart loads are plain on/off, not dimmers and not
@@ -73,7 +80,7 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
 - Network switch mounting heights (owner decision, Nov 15, 2026), as ranges the electrician adjusts on site:
   garage switch 7 at 1 to 2 ft above the floor, switch 2 at 1 to 2 ft below the ceiling, switch 18 at
   1/2 to 1 1/2 ft above the floor; second-floor switches 8 and 16 at 1 to 2 ft below the ceiling; the
-  third-floor switches are in server rack R1 under the vaulted ceiling; shed switch 1 at 1 to 2 ft below
+  third-floor switches are in server rack R1 under the vaulted ceiling; sauna building switch 1 (dressing room west wall since Dec 12, 2026) at 1 to 2 ft below
   the ceiling. (The owner's message named switch 7 twice; the 1/2 to 1 1/2 ft range is taken to be switch 18.)
 - Presence sensors are mostly PoE ESP32 units; normally they drive the lights, wall switches are the fallback.
 - Blinds: powered smart blinds on every window, outlets high near window tops (H# items); double windows get one
@@ -85,7 +92,7 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
 - Network: cable modem under the garage stairs -> media converter -> fiber up to rack R1 on the third floor.
   Two fiber runs share one smurf tube up the riser (item 1 converter, item 18 under-stair switch).
   Fiber from R1 out to small 5/8-port PoE switches near APs, cameras and computers.
-  Every network switch (garage 2, 7, 18, second-floor 8 and 16, shed 1) uplinks by fiber to the aggregation switch
+  Every network switch (garage 2, 7, 18, second-floor 8 and 16, sauna building 1) uplinks by fiber to the aggregation switch
   that sits with the main switch in R1 (owner decision, Nov 10, 2026).
 - Mini-splits shown on the architect sheets are intentionally left off the drawings.
   Their power is drawn (owner decision, Nov 10, 2026) at the four condenser positions on sheet A.2: two
@@ -114,7 +121,7 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
 - Switch 18 is an 8-port PoE switch with a fiber port (owner decision, Nov 10, 2026).
 - S2 is on the west wall near the SW corner, directly west of where it was first drawn (owner decision, Nov 10, 2026).
 - Cameras in the cable plan (owner decision, Nov 12, 2026): garage cameras 3 and 4 on switch 2, 8 and 9 on
-  switch 7, 10 on switch 18; shed camera 2 and shed Wi-Fi AP 3 on shed switch 1.
+  switch 7, 10 on switch 18; sauna building camera 2 and Wi-Fi AP 3 on its switch 1.
 - Ethernet jacks added (owner decision, Nov 12, 2026), two jacks per location: third-floor floor boxes 4 and 5 and
   wall jack 14 become doubles; second-floor jacks 17 high on the media room south wall beside blind outlet H3
   (about 7.5 ft), on switch 8; garage jacks 22 on the north wall between EV1 and EV2 at about 4 ft, on switch 7.
@@ -192,7 +199,7 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
 - Circuit assignments (owner agreed, Nov 12, 2026): bath fan switch S18 and island controller T on C15; stair
   light controllers D on C16; sauna light driver J on C15 too (owner decision, Nov 12, 2026; moved from
   its own C3, which is now a spare). Feeders are numbered F: F1 is the 60 A
-  feeder from main panel MP to shed subpanel A; F2 (125 A) is reserved for a second-floor subpanel if one is added.
+  feeder from main panel MP to sauna building subpanel A; F2 (125 A) is reserved for a second-floor subpanel if one is added.
 - Sauna heater G (owner decision, Nov 12, 2026): on the sauna west wall, just south of the thin line near the
   north end of the room (was on the east wall).
 - West stair to the 3rd floor: wall lights L33 (north leg) and L34 (west leg) on S15 (bottom) + 3rd-floor S9 (top);
@@ -249,25 +256,28 @@ The drawing legends in ../drawings/*.legend.txt are the device-by-device detail.
   Ethernet jacks 4, 5 and 14 (two jacks each since Nov 12, 2026). Routes and
   lengths are in REVIEW.md ("Third-floor Ethernet plan") and drawn on lights-3d.html.
 
-## Sauna / shed outbuilding (drawing v6)
-- 12 x 24 ft south of the garage: north half porch (12x3) + dressing room (west) + wood-burning sauna (east);
-  south half shed, no door between. Fed 60A 240V and fiber from the garage SW corner.
+## Sauna outbuilding (drawing v7; the shed was removed on Dec 12, 2026)
+- 12 x 12 ft south of the garage: porch (12x3) + dressing room (west) + wood-burning sauna (east). The 12 x 12 ft
+  shed that was the south half is removed (owner decision, Dec 12, 2026). Fed 60A 240V and fiber from the
+  garage SW corner.
 - Sauna lights (owner decision, Nov 10, 2026): L1 is strip lighting under the seating bench, like kitchen
   under-cabinet lights. Its control unit J fits a 15 x 11 in space, low on the dressing room north wall by
   the sauna door; the low-voltage wire runs low along the sauna north wall to the bench.
 - Doors (Nov 10, 2026): porch door from the dressing room, 2'8", hinged west, opening out onto the porch
   (designer's assumption). Sauna door at the north end of the wall between the dressing room and the sauna,
   hinged north and opening out into the dressing room (owner decision); 2'0" width is assumed.
-- Shed outlets P2, P3 and P5 removed and P6 moved north on the east wall to where P2 was, by switch 1
-  (owner decision, Nov 10, 2026). Now: P1 dressing room, P4 west wall, P6 east wall.
+- Outlets: P1 in the dressing room only. P2 to P6 were shed outlets and are all removed (P2, P3, P5 on
+  Nov 10, 2026; P4, P6 with the shed on Dec 12, 2026).
 - S1, S2, S4 and control unit J stay east of the porch door for now, although the open sauna door covers
   them (owner decision, Nov 10, 2026).
-- Ground bar G is bonded to subpanel A's grounding bar and to the shed ground rods (Nov 10, 2026).
-- Lights: L1 sauna low-voltage (via control unit J), L2 dressing, L3, L4 shed, L5 porch (centered over the porch door). Switches S1, S2, S4 inside
-  the porch door (currently drawn east of it; side not confirmed), S3 by the shed door.
+- Ground bar G is bonded to subpanel A's grounding bar and to the building ground rods (Nov 10, 2026).
+- Lights: L1 sauna low-voltage (via control unit J), L2 dressing, L5 porch (centered over the porch door). Switches S1, S2, S4 inside
+  the porch door (currently drawn east of it; side not confirmed). L3, L4 and S3 went with the shed.
 
 ## Open questions (not yet answered by the owner)
 - Main panel location: deferred by the owner on Nov 10, 2026. Candidates: garage east wall south of S1/S3, or
   the garage side of the stair wall east of the water heater. It cannot stay under the stair.
-- Sauna/shed switches S1, S2, S4: east or west of the porch door?
+- Sauna switches S1, S2, S4: east or west of the porch door?
+- Sauna building after the shed removal (Dec 12, 2026): confirm the proposed positions of subpanel A, switch 1, AP 3
+  and camera 2, and whether camera 2 stays at all.
 - Riser fiber path, edge switch locations, rack cooling, which switch feeds the 2nd-floor hall sensors.

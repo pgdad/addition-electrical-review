@@ -72,7 +72,7 @@ they sit is the electrician's decision.
 - The step-light page lists no safety certification and the controller page lists CE only (no UL or ETL listing
   stated). Ask whether the inspector accepts them, and whether the 24 V supply must be a listed Class 2 supply.
 - The controllers and the step lights are IP20, for dry indoor places only. They are not assumed for the sauna
-  lights (second floor L21, shed L1), which stay on control unit J.
+  lights (second floor L21, sauna building L1), which stay on control unit J.
 - Each controller and its power supply must stay reachable after the walls and the island are closed.
 - The Mean Well supply has a constant-current stage with an adjustable limit. For these lights it should run as
   a plain 24 V constant-voltage supply; ask the electrician to check the potentiometer setting.
@@ -219,7 +219,7 @@ To settle with the owner:
 Check with the electrician/inspector:
 
 - The listing says dry indoor locations only. That rules it out for the outdoor outlets, and it should be
-  checked for the garage, the bath, the sauna area and the shed before any are used there.
+  checked for the garage, the bath, the sauna area and the sauna building before any are used there.
 - It is not a GFCI outlet. Where GFCI protection is required (kitchen, bath, garage, laundry, outdoors) it has
   to come from the breaker or an upstream GFCI device.
 - The listing does not say whether it is tamper-resistant. Ask whether the inspector requires tamper-resistant

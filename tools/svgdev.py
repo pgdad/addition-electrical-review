@@ -20,7 +20,7 @@ SCALES = {
     "2": ("2-second-floor_v20.svg", (72.7, 50.0), 510.3 / 42.5, 303.8 / (25 + 4 / 12), (0.0, 0.0)),
     # Third floor: legend says "Overall 42'6\" wide" = 38.1..645.9 px; depth 53.9..415.6 px = 25'4" (A.4).
     "3": ("3-third-floor_v32.svg", (38.1, 53.9), 607.8 / 42.5, 361.7 / (25 + 4 / 12), (0.0, 0.0)),
-    # Sauna/shed: title "12 ft x 24 ft"; building rect 60..360 px = 12 ft -> 25 px/ft both ways.
+    # Sauna (shed removed Dec 12, 2026): building rect 60..360 px = 12 ft -> 25 px/ft both ways.
     # Site: 20 ft south of the garage SW corner (z = 22 + 20 = 42 is the porch edge, wall at 45),
     # east wall in line with the garage west wall (x = 0), so local x 0..12 maps to world -12..0.
     "S": ("4-sauna-shed_v6.svg", (60.0, 165.0), 25.0, 25.0, (-12.0, 45.0)),

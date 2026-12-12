@@ -41,7 +41,7 @@ The PDF wins for geometry; these are the differences found.
 | Kitchen layout | A.3: pantry and fridge on the north wall, sink then range on the east wall | v20: fridge where the pantry is, range where the fridge is, sink and DW on the east wall | Recorded as an owner decision in the v20 legend. Range circuit E, hood N and DW circuit M follow the drawing. Confirm the architect knows. |
 | Third-floor reading nook | A.4: the space south of the west office jog (about 5.6 x 4 ft) is unfinished attic behind the office's 5'0" wall, reached through a 22 x 30 attic access panel in that wall | v32 originally drew it outside the outline; it is now the children's reading nook with L10, S11 and a small door | Finishing it is a change for the architect: floor, insulation line and the low sloped ceiling. The nook door lands about where A.4 puts the attic access panel, so the attic beyond needs another way in. The 3D model places the nook's east wall at x 21.2 ft (A.4); the drawing has it at 21.9 ft. |
 | Third-floor closet light | A.4 closet ends about z 14.4 ft | v32 had L7 plotted about 1.3 ft south of the closet's south wall line | Resolved: L7 is now drawn inside the closet. |
-| Outbuilding site note | Task brief: shed east wall in line with the garage **west** wall | v6 sketch shows that, but its label reads "East walls in line" | Fix the label. |
+| Outbuilding site note | Task brief: outbuilding east wall in line with the garage **west** wall | v6 sketch shows that, but its label reads "East walls in line" | Fix the label. |
 | Exterior stair | A.2 plan: "UP 15R (verify)"; A.2 stair data: grade to balcony 16 risers | Not on device drawings | Architect's own inconsistency; affects stair light count only. |
 
 ## Garage and hallway (`1-garage-and-hallway_v20.svg`)
@@ -257,7 +257,7 @@ The PDF wins for geometry; these are the differences found.
   circuit. Both are far below 15 A with LED loads.
 - **Circuit assignments (owner agreed, Nov 12, 2026)**: bath fan switch S18 and island controller T are on C15,
   stair light controllers D on C16, sauna light driver J also on C15 (owner decision, Nov 12, 2026; C3 is now
-  a spare). If the heater control has its own light output, the heater manual decides how J is fed. The shed subpanel feeder is F1 (60 A,
+  a spare). If the heater control has its own light output, the heater manual decides how J is fed. The sauna building subpanel feeder is F1 (60 A,
   from MP); F2 (125 A) is reserved for a second-floor subpanel. Check with the electrician.
 - **Sauna heater G moved (owner decision, Nov 12, 2026)**: now on the sauna west wall, near the north end. That
   wall backs onto the kitchen counter (P13, P27, L16); check with the electrician that the heater's clearances
@@ -322,11 +322,14 @@ The PDF wins for geometry; these are the differences found.
 - **Smoke alarm**: A.4 shows one in the west office. Now drawn as SD1. A.4 has none in the east office;
   now that it is a full floored room, ask the inspector whether it needs its own.
 
-## Sauna / shed outbuilding (`4-sauna-shed_v6.svg`)
+## Sauna outbuilding (`4-sauna-shed_v6.svg`)
+
+The shed half of this building was removed on Dec 12, 2026 (owner decision). The building is now the sauna only:
+porch, dressing room and sauna room, 12 x 12 ft with the porch. The drawing file keeps its old name.
 
 ### Consistency
 - All IDs match between plan and legend and are unique. Switch mapping reads S1 dressing (L2), S2 sauna (L1),
-  S4 porch (L5), S3 shed (L3, L4).
+  S4 porch (L5). L3, L4, S3, P4 and P6 were removed with the shed.
 - Site label: see the mismatch table.
 
 ### Lighting control
@@ -342,18 +345,24 @@ The PDF wins for geometry; these are the differences found.
   room west wall beside that door.
 
 ### Code-oriented checks (check with the electrician/inspector)
-- **Fiber** (owner decision, Nov 10, 2026): the feeder trench carries a second conduit for the fiber to shed
-  switch 1. Check with the electrician: separation between the power and data conduits in the shared trench.
+- **Fiber** (owner decision, Nov 10, 2026): the feeder trench carries a second conduit for the fiber to
+  switch 1. Since Dec 12, 2026 the trench is drawn around the east and south sides of the building to reach subpanel A. Check with the electrician: separation between the power and data conduits in the shared trench.
 - **Feeder**: 60 A, 240 V is ample for a 20 A heater, one 20 A receptacle circuit and a lighting circuit.
+  With the shed gone the load is smaller still; a smaller feeder would do, but ask the electrician before changing it.
   It needs four wires (separate neutral and ground), a disconnect at the building (a main breaker in A),
   and burial depth per the wiring method (18 in for PVC conduit).
 - **Grounding electrode**: a detached building with a feeder needs its own electrode (normally two rods)
-  connected to the subpanel's grounding bar. G is on the south wall and A on the north wall of the shed.
+  connected to the subpanel's grounding bar. G and A are now side by side on the dressing room south wall (proposed, Dec 12, 2026).
   Resolved on the drawing (Nov 10, 2026): G is now shown bonded to A's grounding bar as well as to the rods.
-- **Working clearance** at A: keep 30 in x 36 in clear in the shed. Shed outlets P2, P3 and P5 were removed and P6 moved north to
-  where P2 was (owner decision, Nov 10, 2026), so switch 1 has an outlet about 4 ft away. P6 is south of A's
-  working space; keep it that way.
-- **GFCI**: P1, P4 and P6 on GFCI C2 covers the accessory-building rule. If heater B is cord-connected, its
+- **Subpanel A in the dressing room** (proposed position, Dec 12, 2026): A can not go in the sauna room, so it is
+  on the dressing room south wall at the west end. The dressing room is only 6 ft wide. Keep 30 in x 36 in clear
+  in front of A: heater B was moved east for that, and a bench or hooks must stay out of that space. Ask the
+  inspector whether a panel is acceptable in a sauna dressing room (steam and damp from the sauna door), and
+  whether it needs a damp-location enclosure.
+- **Switch 1 and AP 3 in the dressing room** (Dec 12, 2026): AP 3 is an outdoor model, which suits a damp room.
+  Switch 1 is not; give it a sealed, ventilated enclosure or an outdoor-rated model. It takes power from P1 on
+  GFCI circuit C2, so a GFCI trip also takes down the sauna network.
+- **GFCI**: P1 on GFCI C2 covers the accessory-building rule. If heater B is cord-connected, its
   receptacle needs GFCI too.
 - **Sauna lights and control unit J** (owner decision, Nov 10, 2026): L1 is strip lighting under the seating
   bench, like under-cabinet lights. Control unit J sits in a 15 x 11 in space low on the dressing room north
@@ -361,7 +370,8 @@ The PDF wins for geometry; these are the differences found.
   from the wood stove. Low on the wall is the coolest part of both rooms. Still check J's ambient rating and
   use wire and fixtures rated for sauna temperatures.
 - **Network**: the link from the garage is fiber, so there is no copper between buildings. Camera 2 has SP
-  on G. AP 3 is inside. A switch in an unheated shed needs a cold-rated model. Fiber and power can share a
+  on G. AP 3 is inside the dressing room. A switch in a building that is unheated most of the time needs a
+  cold-rated model. Fiber and power can share a
   trench; give the fiber its own conduit with a pull string.
 
 ## Network
@@ -378,8 +388,8 @@ ceiling AP 21 W (PoE+), PoE doorbell 10 W, ESP32 presence sensor 3 W, spare PoE 
 | Garage 18 (under stair) | camera 10; sensors 13, 14, 15, 19, 20; AP 17; doorbell 16 | 8 | 44 | 8 PoE ports plus SFP. Too many ports for a 5-port. |
 | Second floor 8 (SW closet) | sensors 1, 3, 5, 6; AP 9; doorbell 14; jacks 7 (4); jacks 17 (2, no PoE) | 10 (12 ports in all) | 95 (35 if the jacks draw no PoE) | 16-port PoE switch with a fiber port (owner decision). Four ports spare. |
 | Second floor 16 (family SE corner) | sensors 2, 4, 10, 11, 12, 13; AP 15 | 7 | 39 | New (owner decision): 8-port PoE switch with a fiber port. One port spare. |
-| Third floor R1 | AP 2; AP 3; sensors 7 to 13; jacks 4, 5, 14 (two each, no PoE) | 9 (15 ports in all) | 56 | The aggregation switch beside it takes the six fiber uplinks (garage 2, 7, 18, second-floor 8 and 16, shed 1) plus the modem converter fiber: at least 7 SFP ports. |
-| Shed 1 | camera 2; AP 3 | 2 | 23 | Fine. Cold-rated. |
+| Third floor R1 | AP 2; AP 3; sensors 7 to 13; jacks 4, 5, 14 (two each, no PoE) | 9 (15 ports in all) | 56 | The aggregation switch beside it takes the six fiber uplinks (garage 2, 7, 18, second-floor 8 and 16, sauna building 1) plus the modem converter fiber: at least 7 SFP ports. |
+| Sauna building 1 | camera 2; AP 3 | 2 | 23 | Fine. Cold-rated. |
 
 Total is about 290 to 320 W. Budgets are fine if each switch is picked for port count, not just watts.
 
@@ -438,11 +448,11 @@ are drawn on `lights-3d.html` (3D and the third-floor 2D map, "Ethernet runs" fi
 - Owner decision (Nov 10, 2026): every network switch uplinks by fiber to the aggregation switch that sits
   with the main switch in R1. The six uplinks are now drawn on `lights-3d.html` (orange lines) and listed
   in `lights.json` under `fibers`; they are not yet on the SVG drawings. Estimated lengths with 15 ft of
-  slack: garage 18 about 80 ft, garage 7 about 115 ft, garage 2 about 130 ft, shed 1 about 185 ft (buried
+  slack: garage 18 about 80 ft, garage 7 about 115 ft, garage 2 about 130 ft, sauna building 1 about 205 ft (buried
   conduit to the garage SW corner, then with the switch 2 fiber), second-floor 16 about 45 ft (up the family room southeast corner into the third-floor floor framing, then
   west and north to R1), second-floor 8 about 50 ft (straight up
   into R1 from below the rack strip). Pre-terminated duplex single-mode (OS2) LC works for all of them.
-- The riser now carries four garage-side fibers (2, 7, 18, shed) plus the converter fiber, so size the
+- The riser now carries four garage-side fibers (2, 7, 18, sauna building) plus the converter fiber, so size the
   conduit for five duplex cables and a pull string.
 
 ### Second-floor Ethernet plan (confirmed by the owner, Nov 10, 2026)
@@ -505,8 +515,8 @@ are drawn on `lights-3d.html` and listed in `lights.json` under `cables`.
 - Sensor 12 moved from switch 2 to switch 7: it is 11 ft from 7 and 19 ft from 2, and 7 has spare ports.
 - Cameras 3, 4, 8, 9 and 10 are in the cable plan and drawn on the page (owner decision, Nov 12, 2026). Switch 18
   now uses all 8 of its copper ports; any further device under the stair needs a 16-port there.
-- Shed (owner decision, Nov 12, 2026): shed switch 1 feeds Wi-Fi AP 3 (port 1, Cat6A, 20 ft, 15 W) and outdoor
-  camera 2 (port 2, Cat6, 25 ft, 8 W, via surge protector SP on ground bar G). A 5-port PoE switch with a fiber
+- Sauna building (owner decision, Nov 12, 2026; moved into the dressing room Dec 12, 2026): switch 1 feeds Wi-Fi AP 3
+  (port 1, Cat6A, 10 ft, 15 W) and outdoor camera 2 (port 2, Cat6, 15 ft, 8 W, via surge protector SP on ground bar G). A 5-port PoE switch with a fiber
   port is enough there; pick a cold-rated one.
 - Jacks 21 (owner decision) are four data-only jacks on the north wall by computer outlet P22. Switch 7 is
   a 16-port PoE switch with a fiber port (owner decision, Nov 12, 2026; was 8-port) with its own high outlet P20
@@ -525,8 +535,8 @@ are drawn on `lights-3d.html` and listed in `lights.json` under `cables`.
 | Garage doorbell 16 | No. SP3 and G3 removed (owner decision, Nov 14, 2026). The run is under the hallway roof; a surge on it would reach switch 18 |
 | Garage jacks 11 | Indoor (east face of the wall between the doors), not needed |
 | Second-floor doorbell 14 | No. SP1 and GB1 removed (owner decision, Nov 14, 2026). A surge on it would reach switch 8 |
-| Shed camera 2 | Yes, SP on G |
-| Shed AP 3 | Indoor, not needed |
+| Sauna building camera 2 | Yes, SP on G |
+| Sauna building AP 3 | Indoor (dressing room), not needed |
 
 ### AP coverage
 - Third-floor AP 2 (x 31.9, z 13.6), second-floor AP 15 (x 28.8, z 16.6) and third-floor AP 3 (x 23.4, z 11.4)
@@ -540,7 +550,7 @@ are drawn on `lights-3d.html` and listed in `lights.json` under `cables`.
 
 ## Open questions: recommendations
 
-1. **Sauna/shed switches S1, S2, S4, east or west of the porch door?** West. The east side is a 2.2 ft
+1. **Sauna switches S1, S2, S4, east or west of the porch door?** West. The east side is a 2.2 ft
    corner shared with the sauna door, which has to swing out into that corner and brings heat and steam
    with it. Use the latch side of the porch door if that also turns out to be the west side; if the door
    is hinged west, keep them west anyway and hinge the door east.
@@ -627,7 +637,7 @@ heater on gas. The old house is not included.
 | Garage / hallway | 348 A | 233 A (EV 96 A, mini-splits 96 A, dryer 21 A, general and laundry 20 A) |
 | Second floor | 253 A | 166 A (range 50 A, sauna 40 A, WashTower 27 A, kitchen and other 49 A) |
 | Third floor | 78 A | 29 A (racks 16 A, general 13 A) |
-| Sauna / shed | 60 A feeder | 11 A (heater 8 A, general 3 A) |
+| Sauna building | 60 A feeder | 11 A (heater 8 A, general 3 A) |
 | **Total** | **738 A** | **438 A** |
 
 With the diversity a dwelling calculation allows (NEC 220.82 style: first 10 kVA at 100%, the rest at 40%,
@@ -642,7 +652,7 @@ mini-split nameplates, whether the old house shares this service, and whether EV
 | Garage v20 | Outline 492.0 px wide = 42'6" outside (41'6" label plus two 6 in walls); 292.9 px deep = 25'4" | 11.58 px/ft (x), 11.56 px/ft (z) |
 | Second floor v20 | Outline 510.3 px = 42'6"; 303.8 px = 25'4" | 12.01 px/ft (x), 11.99 px/ft (z) |
 | Third floor v32 | "Overall 42'6" wide" = 607.8 px; 361.7 px = 25'4" | 14.30 px/ft (x), 14.28 px/ft (z) |
-| Sauna/shed v6 | "12 ft x 24 ft": 300 px = 12 ft | 25 px/ft |
+| Sauna v7 | Building 12 ft wide: 300 px = 12 ft | 25 px/ft |
 
 Room labels inside each drawing (media 17'1", family 14'2" x 20'8", east office 14'0") agree with these
 scales to within about 3%, so positions are good to roughly half a foot.

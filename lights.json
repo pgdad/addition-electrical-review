@@ -1405,7 +1405,7 @@
    "key": "S:L1",
    "id": "L1",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Sauna room, under the seating bench",
    "x": -1.36,
    "y": 1.5,
@@ -1422,7 +1422,7 @@
    "key": "S:L2",
    "id": "L2",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Dressing room",
    "x": -9.0,
    "y": 2.5,
@@ -1436,42 +1436,10 @@
    "note": "Legend says 'low lights'; drawn low on the wall as an assumption"
   },
   {
-   "key": "S:L3",
-   "id": "L3",
-   "level": "S",
-   "levelName": "Sauna / shed",
-   "room": "Shed",
-   "x": -8.8,
-   "y": 8.0,
-   "z": 60.8,
-   "type": "ceiling",
-   "switches": [
-    "S:S3"
-   ],
-   "circuit": "C3, 15A",
-   "source": "drawings/4-sauna-shed_v6.svg"
-  },
-  {
-   "key": "S:L4",
-   "id": "L4",
-   "level": "S",
-   "levelName": "Sauna / shed",
-   "room": "Shed",
-   "x": -3.2,
-   "y": 8.0,
-   "z": 60.8,
-   "type": "ceiling",
-   "switches": [
-    "S:S3"
-   ],
-   "circuit": "C3, 15A",
-   "source": "drawings/4-sauna-shed_v6.svg"
-  },
-  {
    "key": "S:L5",
    "id": "L5",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Porch",
    "x": -9.1,
    "y": 7.5,
@@ -2201,7 +2169,7 @@
    "key": "S:S1",
    "id": "S1",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Dressing room, inside the porch door",
    "x": -7.24,
    "y": 4.0,
@@ -2216,7 +2184,7 @@
    "key": "S:S2",
    "id": "S2",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Dressing room, inside the porch door",
    "x": -7.24,
    "y": 4.0,
@@ -2231,29 +2199,13 @@
    "key": "S:S4",
    "id": "S4",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Dressing room, inside the porch door",
    "x": -7.24,
    "y": 4.0,
    "z": 47.2,
    "controls": [
     "S:L5"
-   ],
-   "source": "drawings/4-sauna-shed_v6.svg",
-   "mode": "smart-bulb dimmer"
-  },
-  {
-   "key": "S:S3",
-   "id": "S3",
-   "level": "S",
-   "levelName": "Sauna / shed",
-   "room": "Shed, inside the shed door",
-   "x": -5.0,
-   "y": 4.0,
-   "z": 65.4,
-   "controls": [
-    "S:L3",
-    "S:L4"
    ],
    "source": "drawings/4-sauna-shed_v6.svg",
    "mode": "smart-bulb dimmer"
@@ -3759,10 +3711,10 @@
    "key": "S:B",
    "id": "B",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Space heater outlet, dressing room",
    "kind": "appliance",
-   "x": -9.0,
+   "x": -7.2,
    "y": 1.5,
    "z": 53.28,
    "circuit": "C1 heater, 20A",
@@ -3772,38 +3724,12 @@
    "key": "S:P1",
    "id": "P1",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "room": "Dressing room outlet, GFCI",
    "kind": "wall",
    "x": -11.4,
    "y": 1.5,
    "z": 51.2,
-   "circuit": "C2, 20A GFCI",
-   "source": "drawings/4-sauna-shed_v6.svg"
-  },
-  {
-   "key": "S:P4",
-   "id": "P4",
-   "level": "S",
-   "levelName": "Sauna / shed",
-   "room": "Shed outlet, GFCI",
-   "kind": "wall",
-   "x": -11.4,
-   "y": 1.5,
-   "z": 63.2,
-   "circuit": "C2, 20A GFCI",
-   "source": "drawings/4-sauna-shed_v6.svg"
-  },
-  {
-   "key": "S:P6",
-   "id": "P6",
-   "level": "S",
-   "levelName": "Sauna / shed",
-   "room": "Shed outlet, GFCI",
-   "kind": "wall",
-   "x": -0.6,
-   "y": 1.5,
-   "z": 57.2,
    "circuit": "C2, 20A GFCI",
    "source": "drawings/4-sauna-shed_v6.svg"
   }
@@ -4601,15 +4527,15 @@
    "key": "S:N1",
    "id": "1",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "kind": "switch",
    "name": "PoE switch",
-   "room": "Shed north wall",
-   "x": -3.0,
+   "room": "Dressing room west wall, north of outlet P1",
+   "x": -11.52,
    "y": 6.5,
-   "z": 54.64,
+   "z": 49.12,
    "source": "drawings/4-sauna-shed_v6.svg",
-   "note": "Fiber in from the garage",
+   "note": "Fiber in from the garage; position proposed (Dec 12, 2026)",
    "mountRef": "ceiling",
    "mountRange": [
     1.0,
@@ -4621,29 +4547,30 @@
    "key": "S:N3",
    "id": "3",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "kind": "ap",
    "name": "Outdoor PoE AP",
-   "room": "Inside the shed north wall",
-   "x": -9.2,
+   "room": "Inside the dressing room, high on the west wall",
+   "x": -11.52,
    "y": 7.0,
-   "z": 54.64,
+   "z": 47.4,
    "source": "drawings/4-sauna-shed_v6.svg",
+   "note": "Owner decision, Dec 12, 2026; exact spot proposed",
    "cable": "S:C3"
   },
   {
    "key": "S:N2",
    "id": "2",
    "level": "S",
-   "levelName": "Sauna / shed",
+   "levelName": "Sauna",
    "kind": "camera",
    "name": "Outdoor PoE camera",
-   "room": "Outside the shed south wall",
-   "x": -2.8,
+   "room": "Outside the dressing room south wall",
+   "x": -8.4,
    "y": 8.0,
-   "z": 66.72,
+   "z": 54.64,
    "source": "drawings/4-sauna-shed_v6.svg",
-   "note": "Outdoor copper run; surge protector SP on ground bar G",
+   "note": "Outdoor copper run; surge protector SP on ground bar G; kept after the shed was removed (to confirm)",
    "cable": "S:C2"
   }
  ],
@@ -5894,31 +5821,31 @@
    "from": "S:N1",
    "to": "S:N3",
    "cable": "Cat6A",
-   "poeW": 15,
+   "poeW": 10,
    "count": 1,
    "port": "1",
-   "lengthFt": 20,
-   "route": "Up from switch 1, west above the ceiling along the partition wall, drop to the AP",
+   "lengthFt": 15,
+   "route": "Up the dressing room west wall from switch 1 to the AP just north of it",
    "points": [
     [
-     -3.0,
+     -11.52,
      6.5,
-     54.64
+     49.12
     ],
     [
-     -3.0,
+     -11.52,
      7.5,
-     54.64
+     49.12
     ],
     [
-     -9.2,
+     -11.52,
      7.5,
-     54.64
+     47.4
     ],
     [
-     -9.2,
+     -11.52,
      7.0,
-     54.64
+     47.4
     ]
    ]
   },
@@ -5928,36 +5855,41 @@
    "from": "S:N1",
    "to": "S:N2",
    "cable": "Cat6",
-   "poeW": 8,
+   "poeW": 15,
    "count": 1,
    "port": "2",
-   "lengthFt": 25,
-   "route": "Up from switch 1, south above the shed ceiling, out through the south wall to the camera (surge protector SP on ground bar G)",
+   "lengthFt": 20,
+   "route": "South along the west wall from switch 1, east along the south wall to surge protector SP on ground bar G, then out through the south wall to the camera",
    "points": [
     [
-     -3.0,
+     -11.52,
      6.5,
-     54.64
+     49.12
     ],
     [
-     -3.0,
+     -11.52,
+     7.5,
+     49.12
+    ],
+    [
+     -11.5,
+     7.5,
+     53.6
+    ],
+    [
+     -8.9,
+     7.5,
+     53.6
+    ],
+    [
+     -8.4,
      7.5,
      54.64
     ],
     [
-     -2.8,
-     7.5,
-     54.64
-    ],
-    [
-     -2.8,
-     7.5,
-     66.72
-    ],
-    [
-     -2.8,
+     -8.4,
      8.0,
-     66.72
+     54.64
     ]
    ]
   },
@@ -6839,8 +6771,8 @@
    "from": "S:N1",
    "to": "3:N1",
    "cable": "Fiber, duplex single-mode (OS2), LC",
-   "lengthFt": 185,
-   "route": "Buried conduit from the shed to the garage SW corner, up inside, then with the switch 2 fiber to the riser and R1",
+   "lengthFt": 200,
+   "route": "Down beside subpanel A, buried conduit along the south and east sides of the sauna building to the garage SW corner, up inside, then with the switch 2 fiber to the riser and R1",
    "levels": [
     "3",
     "G",
@@ -6849,21 +6781,33 @@
    "plan": {
     "S": [
      [
-      -3.0,
-      54.64
+      -11.52,
+      49.12
      ],
      [
-      -0.5,
-      54.64
+      -11.5,
+      49.1
      ],
      [
-      -0.5,
-      54.64
+      -11.5,
+      53.7
+     ],
+     [
+      -11.0,
+      53.7
+     ],
+     [
+      -11.0,
+      54.6
+     ],
+     [
+      1.0,
+      54.6
      ]
     ],
     "G": [
      [
-      -0.5,
+      1.0,
       21.4
      ],
      [
@@ -6904,22 +6848,37 @@
    },
    "points": [
     [
-     -3.0,
+     -11.52,
      6.5,
-     54.64
+     49.12
     ],
     [
-     -0.5,
-     5.0,
-     54.64
+     -11.5,
+     6.5,
+     49.1
     ],
     [
-     -0.5,
+     -11.5,
+     6.5,
+     53.7
+    ],
+    [
+     -11.0,
+     6.5,
+     53.7
+    ],
+    [
+     -11.0,
      -2.0,
-     54.64
+     54.6
     ],
     [
-     -0.5,
+     1.0,
+     -2.0,
+     54.6
+    ],
+    [
+     1.0,
      -2.0,
      21.4
     ],

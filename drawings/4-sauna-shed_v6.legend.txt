@@ -1,4 +1,4 @@
-Sauna and shed outbuilding (north up, 12 ft x 24 ft)
+Sauna outbuilding (north up, 12 ft x 12 ft with the porch)
 Porch, 12 x 3 ft
 Wood
 stove
@@ -7,9 +7,6 @@ Sauna
 room
 Dressing
 room
-Shed, 12 x 12 ft
-no door to the sauna side
-Shed door
 Power and fiber,
 from garage SW corner
 A
@@ -19,50 +16,48 @@ A
 J
 B
 P1
-P4
 L1
 L2
-L3
-L4
 L5
 S1
 S2
 S4
-S3
-P6
 G
 SP
 Site
 Garage
 Sauna
-Shed
 20 ft
-Shed east wall in line with garage west wall
+Sauna east wall in line with garage west wall
 Network and power
-1 PoE switch, fiber in, shed north wall
+1 PoE switch, fiber in, dressing room west wall
 2 PoE camera, outside south wall
-3 Outdoor PoE AP, inside north wall
-A Subpanel, 60A 240V feeder F1 (my pick)
+3 Outdoor PoE AP, inside, dressing room west wall
+A Subpanel, 60A 240V feeder F1, dressing room
 B Space heater, 20A dedicated
 J Sauna light control unit, low, dressing room
 P1 Dressing room outlet
-P4, P6 Shed outlets, GFCI
+P4, P6 Removed with the shed (Dec 12, 2026)
 L1 Low-voltage lights under the sauna bench
 L2 Dressing room low lights
-L3-L5 Shed (L3, L4), porch (L5, over the door) lights
+L5 Porch light, over the door
 S1, S2, S4 Dressing, sauna, porch (by door)
-S3 Shed lights, by the door
-Circuits: C1 B heater 20A; C2 P1, P4, P6
-20A GFCI; C3 J, L1-L5 15A
+L3, L4, S3 Removed with the shed (Dec 12, 2026)
+Circuits: C1 B heater 20A; C2 P1
+20A GFCI; C3 J, L1, L2, L5 15A
 Dashed: low-voltage run from J, low
 G Ground bar by camera 2, bonded to A (green)
 SP Surge on camera 2 run, on G
 J: control unit for the sauna lights, in a 15 x 11 in space low on the dressing room north wall by the sauna door.
 L1: strip lights under the seating bench, like under-cabinet lights, heat rated. The low-voltage wire runs low along
 the sauna north wall from J to the bench, away from the wood stove.
-G is bonded to subpanel A's grounding bar (green line along the east wall) and to the shed ground rods.
+G is bonded to subpanel A's grounding bar (short green line) and to the building ground rods.
 Doors: porch door from the dressing room, 2'8", hinged west, opens out onto the porch. Sauna door at the north end
 of the wall between the dressing room and the sauna, 2'0", hinged north, opens out into the dressing room (owner decision).
-Shed outlets P2, P3 and P5 removed (Nov 10, 2026). P6 moved north to where P2 was, by switch 1. Now: P1, P4, P6.
-Feeder trench from the garage: two conduits, one for the 60A feeder and a separate one for the fiber to switch 1.
+Outlets: P1 only. P2 to P6 were shed outlets and are removed (P2, P3, P5 on Nov 10, 2026; P4, P6 on Dec 12, 2026).
+Feeder trench from the garage, around the east and south sides: two conduits, one for the 60A feeder, one for the fiber to switch 1.
 Switch 1 feeds Wi-Fi AP 3 and camera 2 by Ethernet (owner decision, Nov 12, 2026); camera 2 via surge protector SP on G.
+Dec 12, 2026 (owner decision): the shed is removed. The building is the sauna only: porch, dressing room and sauna room.
+Moved into the dressing room (positions proposed, not yet confirmed): subpanel A, ground bar G and surge protector SP on the
+south wall; PoE switch 1 and outdoor AP 3 high on the west wall. Camera 2 moved to the new south wall. Heater B moved east
+to keep the space in front of A clear. Switch 1 takes its power from P1 below it; the fiber comes in beside the feeder at A.

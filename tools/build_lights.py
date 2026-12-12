@@ -15,7 +15,7 @@ F2 = 10.46                   # hallway floor + 15 risers x 7.5" (9'4.5")
 F3 = F2 + 10.15              # + 16 risers x 7-9/16" (10'1.75")
 G_CEIL = 9.42                # A.2: garage 9'5" (notes say 9 ft)
 FLOOR = {"G": 0.0, "2": F2, "3": F3, "S": 0.0}
-LEVEL_NAME = {"G": "Garage and hallway", "2": "Second floor", "3": "Third floor", "S": "Sauna / shed"}
+LEVEL_NAME = {"G": "Garage and hallway", "2": "Second floor", "3": "Third floor", "S": "Sauna"}
 SOURCE = {k: "drawings/" + v[0] for k, v in SCALES.items()}
 
 def east_stair_h(x):         # garage -> 2nd floor flight, rises going west from x=42.5 to x=32.4
@@ -107,8 +107,6 @@ LIGHTS = {
  "S": {
   "L1": ("Sauna room, under the seating bench", "low-voltage", 1.5, "C3 (control unit J, 15A)", "Strip lights under the bench, heat rated; low-voltage wire runs low along the sauna north wall from control unit J"),
   "L2": ("Dressing room", "wall", 2.5, "C3, 15A", "Legend says 'low lights'; drawn low on the wall as an assumption"),
-  "L3": ("Shed", "ceiling", 8.0, "C3, 15A", ""),
-  "L4": ("Shed", "ceiling", 8.0, "C3, 15A", ""),
   "L5": ("Porch", "outdoor", 7.5, "C3, 15A", "Porch ceiling, centered over the porch door"),
  },
 }
@@ -167,7 +165,6 @@ SWITCHES = {
  ("S", "S1"): ("Dressing room, inside the porch door", k("S", "L2")),
  ("S", "S2"): ("Dressing room, inside the porch door", k("S", "L1")),
  ("S", "S4"): ("Dressing room, inside the porch door", k("S", "L5")),
- ("S", "S3"): ("Shed, inside the shed door", k("S", "L3", "L4")),
 }
 # 3-way pairs (one colour per pair in the model)
 PAIRS = [
@@ -274,7 +271,6 @@ OUTLETS = {
  "S": [
   ("B", "Space heater outlet, dressing room", "appliance", 1.5, "C1 heater, 20A"),
   ("P1", "Dressing room outlet, GFCI", "wall", 1.5, "C2, 20A GFCI"),
-  ("P4 P6", "Shed outlet, GFCI", "wall", 1.5, "C2, 20A GFCI"),
  ],
 }
 HALL_OUTLETS = {"P14", "P15", "P16", "P17"}
@@ -309,9 +305,9 @@ NETWORK = {
   ("3", "ap", "UniFi wall AP", "West office east wall, south of the door", 6.0, ""),
  ],
  "S": [
-  ("1", "switch", "PoE switch", "Shed north wall", 5.0, "Fiber in from the garage"),
-  ("3", "ap", "Outdoor PoE AP", "Inside the shed north wall", 7.0, ""),
-  ("2", "camera", "Outdoor PoE camera", "Outside the shed south wall", 8.0, "Outdoor copper run; surge protector SP on ground bar G"),
+  ("1", "switch", "PoE switch", "Dressing room west wall, north of outlet P1", 5.0, "Fiber in from the garage; position proposed (Dec 12, 2026)"),
+  ("3", "ap", "Outdoor PoE AP", "Inside the dressing room, high on the west wall", 7.0, "Owner decision, Dec 12, 2026; exact spot proposed"),
+  ("2", "camera", "Outdoor PoE camera", "Outside the dressing room south wall", 8.0, "Outdoor copper run; surge protector SP on ground bar G; kept after the shed was removed (to confirm)"),
  ],
 }
 # ---- Ethernet runs (proposed, third floor only so far): level -> (switch item, [(device item, cable, PoE W (0 = data only),
@@ -359,10 +355,10 @@ CABLES = {
   ]),
  ],
 }
-# Shed (owner decision, Nov 12, 2026): AP 3 and camera 2 on shed switch 1.
+# Sauna (owner decision, Nov 12, 2026; shed removed Dec 12, 2026): AP 3 and camera 2 on sauna switch 1.
 CABLES["S"] = [("1", [
-   ("3", "Cat6A", 15, [], "Up from switch 1, west above the ceiling along the partition wall, drop to the AP"),
-   ("2", "Cat6", 8, [(-2.8, 54.64)], "Up from switch 1, south above the shed ceiling, out through the south wall to the camera (surge protector SP on ground bar G)"),
+   ("3", "Cat6A", 10, [], "Up the dressing room west wall from switch 1 to the AP just north of it"),
+   ("2", "Cat6", 15, [(-11.5, 53.6), (-8.9, 53.6)], "South along the west wall from switch 1, east along the south wall to surge protector SP on ground bar G, then out through the south wall to the camera"),
 ])]
 # Second floor (proposed): west half on switch 8 in the SW closet, east half on switch 16 in the family room SE corner.
 _W8 = "Up from switch 8 in the closet, "
@@ -396,8 +392,8 @@ FIBER = [
  ("G", "18", [("G", 41.15, 8.8, 1.46)] + _UP, "Up from switch 18 to the riser beside it, up the north wall to the third-floor north eave, west, then south above the office wall to R1"),
  ("G", "7",  [("G", 1.2, 8.8, 1.2), ("G", 1.2, 8.8, 0.6)] + _UP, "East along the garage north wall to the riser, then up and across the third floor to R1"),
  ("G", "2",  [("G", 1.2, 8.8, 20.75), ("G", 0.6, 8.8, 20.75), ("G", 0.6, 8.8, 0.6)] + _UP, "North along the garage west wall, east along the north wall to the riser, then up to R1"),
- ("S", "1",  [("S", -0.5, 5.0, 54.64), ("S", -0.5, -2.0, 54.64), ("G", -0.5, -2.0, 21.4), ("G", 0.6, -2.0, 21.4), ("G", 0.6, 8.8, 21.4), ("G", 0.6, 8.8, 0.6)] + _UP,
-  "Buried conduit from the shed to the garage SW corner, up inside, then with the switch 2 fiber to the riser and R1"),
+ ("S", "1",  [("S", -11.5, 6.5, 49.1), ("S", -11.5, 6.5, 53.7), ("S", -11.0, 6.5, 53.7), ("S", -11.0, -2.0, 54.6), ("S", 1.0, -2.0, 54.6), ("G", 1.0, -2.0, 21.4), ("G", 0.6, -2.0, 21.4), ("G", 0.6, 8.8, 21.4), ("G", 0.6, 8.8, 0.6)] + _UP,
+  "Down beside subpanel A, buried conduit along the south and east sides of the sauna building to the garage SW corner, up inside, then with the switch 2 fiber to the riser and R1"),
  ("2", "16", [("2", 35.3, 8.6, 23.2), ("3", 35.3, -0.6, 24.8), ("3", 24.6, -0.6, 24.8), ("3", 24.6, -0.6, 14.16)],
   "Up the family room southeast corner into the third-floor floor framing, west along the south wall, north under the rack strip, up into R1"),
  ("2", "8",  [("2", 2.19, 8.6, 15.71), ("2", 24.05, 8.6, 15.71), ("2", 24.05, 8.6, 14.16)], "East above the second-floor ceiling to below the rack strip, then straight up through the floor into R1"),
